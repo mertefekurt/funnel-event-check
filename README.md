@@ -1,5 +1,7 @@
 # funnel-event-check
 
+This project is now part of [recordlint](https://github.com/mertefekurt/recordlint) as `recordlint check funnel-event-check`. This repository is archived.
+
 Audit product funnel events for ordering, ownership, and conversion gaps.
 
 It is a small command-line checker with no dependencies. Give it a file of short, plain-language records and it reports the ones that match a known problem.
